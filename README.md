@@ -3,6 +3,7 @@
 Lærebok i Matematikk 2P-Y (MAT1151), påbygging til generell studiekompetanse. Boka finnes som nettside og som PDF.
 
 - **Nettside:** https://rolldan.github.io/MAT1151/ (når GitHub Pages er slått på)
+- **Uten nett:** last ned mappen og åpne `index.html`
 - **Skriftlig utgave:** `nettside/pdf/hele-boka.pdf` og én PDF per kapittel
 
 ## Innhold
